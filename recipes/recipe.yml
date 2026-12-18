@@ -29,7 +29,6 @@ modules:
         - loupe
         - gnome-text-editor
         - python3-tkinter
-        - firefox
         - openssl3-libs.i686 #gambiarra acel
         
     remove:
