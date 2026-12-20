@@ -2,7 +2,7 @@
 name: muos
 description: Muuuuuuuuuuuu
 
-base-image: ghcr.io/ublue-os/bazzite:gnome
+base-image: ghcr.io/ublue-os/bazzite
 image-version: latest
 modules:
   - type: dnf
@@ -18,17 +18,13 @@ modules:
         - noctalia
         - kitty
         - mpv
-        - gnome-tweaks
         - cockpit
-        - nautilus-open-any-terminal
         - android-tools
         - awww
         - wlr-randr
         - nwg-look
-        - loupe
-        - gnome-text-editor
         - python3-tkinter
-        - openssl3-libs.i686 #gambiarra acel
+        - openssl3-libs.i686 #gambiarra accel
         
     remove:
       packages:
